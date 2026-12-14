@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🎓 LAB2RAG
+# LLM & RAG 
 
 ### Question Answering over a University PDF using Retrieval-Augmented Generation
 
